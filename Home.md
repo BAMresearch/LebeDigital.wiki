@@ -9,7 +9,13 @@ In order to answer the question, what metadata we would have to store, we should
 
 * Return all data in the area of constitutive models for concrete that are based on at least 20 different experimental data from different labs?
 
+* Point me to all specific data that was used in the calibration of the following model parameters.
 
+* How was the model set up (link to a specific WORKFLOW), including the procedure (deterministic opt, sampling method, Bayes, etc.)?
+
+* How was the forward model chosen, and what guided the decision?
+
+* Who performed the model calibration and which is the underlying exerperimental process (e.g. also raw data, owner/agent, instances of that)?
 
 
 
