@@ -17,7 +17,7 @@ In order to answer the question, what metadata we would have to store, we should
 
 * Who performed the model calibration and which is the underlying exerperimental process (e.g. also raw data, owner/agent, instances of that)?
 
-
+* (And, of course, for the evaluation of models and impacts/insights beyond them:) What were the resulting parameters, the resulting function values, data ranges, and the respective uncertainties?
 
 
 
