@@ -17,7 +17,7 @@
   * version
   * maintainer, company
 
-#inference 
+# inference 
   * priors
   * likelihood
      * model error
