@@ -24,7 +24,7 @@
   * inference scheme (MCMC, Gibbs, Variational Bayes, deterministic)
      * parameters (num_samples, burn_in)
 
-#results
+# results
   * (posterior) parameters 
   * applicability of model / model parameters (e.g. temperature, strain range, ...)
   * metrics describing the quality of model calibration
