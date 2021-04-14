@@ -15,7 +15,7 @@ In order to answer the question, what metadata we would have to store, we should
 * How was the model set up (link to a specific WORKFLOW), including the procedure (deterministic opt, sampling method, Bayes, etc.)?
 
 * How was the forward model chosen, and what guided the decision?
-  *Unger: I would argue that this is not part of the data base, because I don't see any general way of searching for this reasoning in a meta data type of general procedure.
+  * Unger: I would argue that this is not part of the data base, because I don't see any general way of searching for this reasoning in a meta data type of general procedure.
 
 * Who performed the model calibration and which is the underlying experimental process (e.g. also raw data, owner/agent, instances of that)?
 
