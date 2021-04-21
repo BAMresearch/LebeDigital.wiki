@@ -4,7 +4,9 @@
   * material
   * geometry
 * access information (publicly available?)
+* store query, version of data
 * store result of query ?
+* preprocessing steps, pipeline (where to put this, workflow?)
 
 # model (forward)
 * parameters (values or just types?)
