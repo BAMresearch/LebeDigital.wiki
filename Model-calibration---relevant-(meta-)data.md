@@ -5,7 +5,7 @@
   * geometry
 * access information (publicly available?)
 
-# model
+# model (forward)
 * parameters (values or just types?)
 * simulation procedure 
   * FEM, CFD, 
