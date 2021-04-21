@@ -6,7 +6,7 @@
 * access information (publicly available?)
 
 # model
-* parameters
+* parameters (values or just types?)
 * simulation procedure 
   * FEM, CFD, 
      * constititutive model (plasticity, fatigue)
