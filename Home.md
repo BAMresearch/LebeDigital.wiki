@@ -14,6 +14,13 @@ In order to answer the question, what metadata we would have to store, we should
 
 * How was the model set up (link to a specific WORKFLOW), including the procedure (deterministic opt, sampling method, Bayes, etc.)?
 
+* [rfalkenb] How exactly is the residual defined that goes into the optimiser?
+
+* [rfalkenb] How were specific datapoints addressed to be neglected or overweighted?
+
+* [rfalkenb] What is/are the stop criterion(s) (residual/maxIter)?
+
+
 * How was the forward model chosen, and what guided the decision?
   * Unger: I would argue that this is not part of the data base, because I don't see any general way of searching for this reasoning in a meta data type of general procedure.
 
