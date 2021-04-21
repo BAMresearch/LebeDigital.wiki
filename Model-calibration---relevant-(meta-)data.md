@@ -4,6 +4,7 @@
   * material
   * geometry
 * access information (publicly available?)
+* store result of query ?
 
 # model (forward)
 * parameters (values or just types?)
