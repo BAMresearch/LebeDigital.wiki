@@ -1,4 +1,4 @@
-# data (model error?)
+# exp. data (model error?)
 * sensors (with spatial positions, correlations, sensor accuracy)
 * setup (e.g. compression test on concrete, tensile test of steel)
   * material
