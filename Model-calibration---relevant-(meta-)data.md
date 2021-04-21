@@ -9,29 +9,33 @@
 * preprocessing steps, pipeline (where to put this, workflow?)
 
 # model (forward)
-* parameters (values or just types?)
+* parameters (values or just types?, (deterministic, stochastich, inference?)
 * simulation procedure 
   * FEM, CFD, 
      * constititutive model (plasticity, fatigue)
-     * resolution in space and time
-     * discretization scheme
+     * discretization in space and time
+     * inital / boundary conditions
 * software 
   * url/git
   * version
   * maintainer, company
 
 # inference 
-  * priors
+  * parameters (initial values, priors)
   * likelihood
      * model error
+     * noise model
   * inference scheme (MCMC, Gibbs, Variational Bayes, deterministic)
      * parameters (num_samples, burn_in)
 
 # results
-  * (posterior) parameters 
-  * applicability of model / model parameters (e.g. temperature, strain range, ...)
+  * (posterior) parameters (samples, distribution - common information)
+  * applicability of model / model parameters (e.g. temperature, strain range, ...) Difficult to describe?
   * metrics describing the quality of model calibration
+     * model evidence
+     * average/root mean square error (different experiments/sensor types)
   * similar results with other models (e.g. Bayes factor)
-  * how was the complete workflow setup (computational workflow?)
+
+# How was the complete workflow setup (computational workflow?)
 
 
