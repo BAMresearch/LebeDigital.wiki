@@ -1,13 +1,13 @@
-# Usecase elastic modulus
-## General introduction to the problem
+## Usecase elastic modulus
+### General introduction to the problem
 Here is some text
 
-## Description of the inference problem
+### Description of the inference problem
 Here is some text
 
-## Description of the inference procedure
+### Description of the inference procedure
 Here is some text
 
-# Usecase Hannover fair demonstrator
+## Usecase Hannover fair demonstrator
 
-# Usecase white box modelling and damage identification
+## Usecase white box modelling and damage identification
