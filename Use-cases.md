@@ -29,9 +29,7 @@ Let us assume that the unknown distribution of the critical height - let us call
 
 <img src="https://render.githubusercontent.com/render/math?math=\ell(\theta) = \prod_{i=1}^{n}P(h_{c,i}<h_i\mid\theta)^{1-\delta_i}P(h_{c,i}\geq h_i\mid\theta)^{\delta_i}">
 
-Here, <img src="https://render.githubusercontent.com/render/math?math=n"> is the number of conducted tests, <img src="https://render.githubusercontent.com/render/math?math=h_{i}"> and <img src="https://render.githubusercontent.com/render/math?math=h_{c,i}"> are the tested and true critical height of dynamite stick <img src="https://render.githubusercontent.com/render/math?math=i"> respectively, and <img src="https://render.githubusercontent.com/render/math?math=\delta_i"> is defined via
-
-<img src="https://render.githubusercontent.com/render/math?math=\delta_i = \begin{cases} 0 & \text{test $i$ did not result in an explosion}\\ 1 & \text{test $i$ did result in an explosion} \end{cases}">
+Here, <img src="https://render.githubusercontent.com/render/math?math=n"> is the number of conducted tests, <img src="https://render.githubusercontent.com/render/math?math=h_{i}"> and <img src="https://render.githubusercontent.com/render/math?math=h_{c,i}"> are the tested and true critical height of dynamite stick <img src="https://render.githubusercontent.com/render/math?math=i"> respectively, and <img src="https://render.githubusercontent.com/render/math?math=\delta_i"> is defined as 1 if test <img src="https://render.githubusercontent.com/render/math?math=i"> resulted in an explosion, and <img src="https://render.githubusercontent.com/render/math?math=\delta_i=0"> if no explosion occurred in test <img src="https://render.githubusercontent.com/render/math?math=i">.
 
 ## General remarks
  Latex modeling with [hack for latex rendering](https://gist.github.com/a-rodin/fef3f543412d6e1ec5b6cf55bf197d7b)
