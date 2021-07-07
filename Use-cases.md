@@ -35,6 +35,10 @@ Here, <img src="https://render.githubusercontent.com/render/math?math=\theta=(\m
 
 where <img src="https://render.githubusercontent.com/render/math?math=\Phi"> is the cumulative distribution function (CDF) of the standard normal distribution. Given some test data, one can now solve this problem in a frequentist manner by maximizing the likelihood, or via a Bayesian approach, if one additionally defines priors for <img src="https://render.githubusercontent.com/render/math?math=\mu"> and <img src="https://render.githubusercontent.com/render/math?math=\sigma">.
 
+## 3. Usecase component fatigue life
+### General introduction to the problem
+Assume you are the manufacturer of some mechanical component, whose structural integrity is import for safety reasons. Furhter assume, that the considered component is primarily experiencing cyclic loads during operation (the maginitude of which is known), so that the most important failure mode to design against is fatigue (e.g. low cycle faituge, LCF). In this setup, you now want to estimate the expected life of your component in statistical terms, so that you can give some guarantees about the component life span. Since the component is relevant from a safety perspective, you decide to do direct component testing. So you take <img src="https://render.githubusercontent.com/render/math?math=n"> components from your production line, and give it to your testing lab. Since the testing procedure is expensive, you decide that each experiment should be stoped if failure did not occurr when reaching a high number of cycles, let us call it <img src="https://render.githubusercontent.com/render/math?math=N_\mathrm{max}">.
+
 
 ## General remarks
  Latex modeling with [hack for latex rendering](https://gist.github.com/a-rodin/fef3f543412d6e1ec5b6cf55bf197d7b)
