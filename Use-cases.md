@@ -16,7 +16,7 @@ Here is some text related to likelihood and prior, forward model, data, ..
 Here is some text related to the approach used to solve the problem (Gibbs, MCMC, special structures)
 
 ## Usecase Hannover fair demonstrator
-<img src="https://github.com/your_image.png" alt="Your image title" width="250"/>
+<img src="https://raw.githubusercontent.com/wiki/BAMresearch/ModelCalibration/images/2020_10_DVM_Digital_images_20D38-1_small.jpg" alt="Hannover fair demonstrator" width="250"/>
 
 ![Demonstrator](images/2020_10_DVM_Digital_images_20D38-1_small.jpg)
 ![Foto Demonstrator2](images/2020_10_DVM_Digital_images_20D38-48.jpg)
