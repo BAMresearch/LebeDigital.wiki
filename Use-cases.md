@@ -10,8 +10,8 @@ The problem is related to the identification of the Youngs modulus of concrete f
 
 
 ## Usecase Hannover fair demonstrator
-<img src="https://raw.githubusercontent.com/wiki/BAMresearch/ModelCalibration/images/2020_10_DVM_Digital_images_20D38-1_small.jpg" alt="Hannover fair demonstrator" height="240"/>
-<img src="https://raw.githubusercontent.com/wiki/BAMresearch/ModelCalibration/images/2020_10_DVM_Digital_images_20D38-48.jpg" alt="Hannover fair demonstrator" height="240"/>
+<img src="https://raw.githubusercontent.com/wiki/BAMresearch/ModelCalibration/images/2020_10_DVM_Digital_images_20D38-1_small.jpg" alt="Hannover fair demonstrator" height="200"/>
+<img src="https://raw.githubusercontent.com/wiki/BAMresearch/ModelCalibration/images/2020_10_DVM_Digital_images_20D38-48.jpg" alt="Hannover fair demonstrator" height="200"/>
 The setup is used to illustrate the concept of a digital twin. Here, additional information should be provided by augmenting data with models to predict data that is not measurable (in this case that could be a stress within the structure, e.g. for a fatigue analysis).
 In the setting, we are 
 
