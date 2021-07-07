@@ -6,7 +6,7 @@ The problem is related to the identification of the Youngs modulus of concrete f
 * include the uncertainty of the measurements (including both stress/strain or similarly load/displacements)
 * estimate, how good the model is able to approximate the first and second loading cycle as well as the third one
 * assume that for each sample (e.g. usually 3, but we usually have the compression data = first cycle for another 3) there is a different Young's modulus, compute the distribution of these Youngs moduli
-* use an elastic model with the parameters identified from above in a constitutive formulation to predict the probability distribution of the mid-span dislacement of a structure (e.g. 3-point bending test)
+* use an elastic model with the parameters identified from above in a constitutive formulation to predict the probability distribution of the mid-span displacement of a structure (e.g. 3-point bending test)
 
 ### Description of the inference problem
 Here is some text related to likelihood and prior, forward model, data, ..
@@ -16,11 +16,8 @@ Here is some text related to likelihood and prior, forward model, data, ..
 Here is some text related to the approach used to solve the problem (Gibbs, MCMC, special structures)
 
 ## Usecase Hannover fair demonstrator
-![Demonstrator](images/2020_10_DVM_Digital_images_20D38-1_small.jpg)
-
-
-Test
-![Foto Demonstrator2](images/2020_10_DVM_Digital_images_20D38-48.jpg)
+![Demonstrator](images/2020_10_DVM_Digital_images_20D38-1_small.jpg| height = 100px)
+![Foto Demonstrator2](images/2020_10_DVM_Digital_images_20D38-48.jpg | height = 100px)
 
 
 
