@@ -18,6 +18,17 @@ The problem is related to the identification of the Youngs modulus of concrete f
 
 ## Usecase white box modelling and damage identification
 
+
+
+## 2. Usecase explosives testing
+### General introduction to the problem
+This problem deals with finding the probability distribution of a threshold value that cannot be measured directly. Assume you produce an explosive (say sticks of dynamite) and you want to know to know the critical height from which you can drop a stick of dynamite triggering its explosion. So you conduct several tests (each time with a new stick of dynamite) where you drop the sticks from different heights. The outcome of each test is either an explosion or no explosion. After the experiments you want to estimate the PDF of the critical height.
+
+### Description of the inference problem
+Let us assume that the unknown distribution follows a normal distribution <img src="https://render.githubusercontent.com/render/math?math=\mathcal{N}(\mu,\sigma)">. Hence, we want to infer 
+
+
+
 ## General remarks
  Latex modeling with [hack for latex rendering](https://gist.github.com/a-rodin/fef3f543412d6e1ec5b6cf55bf197d7b)
 
