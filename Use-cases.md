@@ -20,7 +20,7 @@ The problem is related to the identification of the Youngs modulus of concrete f
 
 
 
-## 2. Usecase explosives testing
+## 2. Usecase critical height of explosives
 ### General introduction to the problem
 This problem deals with finding the probability distribution of a threshold value that cannot be measured directly. As a result we will have to deal with censored data. Assume you produce an explosive (say sticks of dynamite) and you want to know to know the critical height from which you can drop a stick of dynamite triggering its explosion. Since you are a practical person, you conduct several tests (each time with a new stick of dynamite) where you drop the sticks from different heights (usually one applies so-called staircase or up-and-down test schemes here, see https://en.wikipedia.org/wiki/Up-and-Down_Designs). The outcome of each test is always one of two things: either you get an explosion or or you don't. After all experiments have been conducted, you want to estimate the probability density function (PDF) of the critical height, since you consider the critical height as a random variable across your produced sticks of dynamite.
 
