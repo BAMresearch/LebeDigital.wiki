@@ -33,7 +33,7 @@ Here, <img src="https://render.githubusercontent.com/render/math?math=\theta=(\m
 
 <p align="center"><img src="https://render.githubusercontent.com/render/math?math=\ell(\mu,\sigma) = \prod_{i=1}^{n}\Phi\Big(\frac{h_i-\mu}{\sigma}\Big)^{\delta_i}\Big(1-\Phi\Big(\frac{h_i-\mu}{\sigma}\Big)\Big)^{1-\delta_i}"></p>
 
-where <img src="https://render.githubusercontent.com/render/math?math=\Phi"> is the cumulative distribution function (CDF) of the standard normal distribution.
+where <img src="https://render.githubusercontent.com/render/math?math=\Phi"> is the cumulative distribution function (CDF) of the standard normal distribution. Given some test data, one can now solve this problem in a frequentist manner by maximizing the likelihood, or via a Bayesian approach, if one additionally defines priors on <img src="https://render.githubusercontent.com/render/math?math=\mu"> and <img src="https://render.githubusercontent.com/render/math?math=\sigma">.
 
 
 ## General remarks
