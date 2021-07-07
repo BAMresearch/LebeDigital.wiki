@@ -16,8 +16,10 @@ Here is some text related to likelihood and prior, forward model, data, ..
 Here is some text related to the approach used to solve the problem (Gibbs, MCMC, special structures)
 
 ## Usecase Hannover fair demonstrator
-![Demonstrator](images/2020_10_DVM_Digital_images_20D38-1_small.jpg| height = 100px)
-![Foto Demonstrator2](images/2020_10_DVM_Digital_images_20D38-48.jpg | height = 100px)
+<img src="https://github.com/your_image.png" alt="Your image title" width="250"/>
+
+![Demonstrator](images/2020_10_DVM_Digital_images_20D38-1_small.jpg)
+![Foto Demonstrator2](images/2020_10_DVM_Digital_images_20D38-48.jpg)
 
 
 
