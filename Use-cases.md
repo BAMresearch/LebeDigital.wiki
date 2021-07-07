@@ -12,12 +12,14 @@ The problem is related to the identification of the Youngs modulus of concrete f
 ## Usecase Hannover fair demonstrator
 <img src="https://raw.githubusercontent.com/wiki/BAMresearch/ModelCalibration/images/2020_10_DVM_Digital_images_20D38-1_small.jpg" alt="Hannover fair demonstrator" height="240"/>
 <img src="https://raw.githubusercontent.com/wiki/BAMresearch/ModelCalibration/images/2020_10_DVM_Digital_images_20D38-48.jpg" alt="Hannover fair demonstrator" height="240"/>
-
+The setup is used to illustrate the concept of a digital twin. Here, additional information should be provided by augmenting data with models to predict data that is not measurable (in this case that could be a stress within the structure, e.g. for a fatigue analysis).
+In the setting, we are 
 
 
 
 ## Usecase white box modelling and damage identification
-
+### General introduction to the problem
+Given insitu-CT data (complete displacement field) in a compression test or 3 point bending test for different loading scenarios, identify the constitutive model and also regions in the stress-strain domain that are not accurately captured by the model. Use the approach of the displacements in the model being latent random variables (FEMU-F) with the likelihood function being the residual of the pde to be solved. This can potentially be extended to multiple specimens (identifying a distribution of parameters instead of a single set of parameters).
 
 
 ## 2. Usecase critical height of explosives
