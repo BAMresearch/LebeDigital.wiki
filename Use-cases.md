@@ -10,10 +10,9 @@ The problem is related to the identification of the Youngs modulus of concrete f
 
 
 ## Usecase Hannover fair demonstrator
-<img src="https://raw.githubusercontent.com/wiki/BAMresearch/ModelCalibration/images/2020_10_DVM_Digital_images_20D38-1_small.jpg" alt="Hannover fair demonstrator" width="250"/>
+<img src="https://raw.githubusercontent.com/wiki/BAMresearch/ModelCalibration/images/2020_10_DVM_Digital_images_20D38-1_small.jpg" alt="Hannover fair demonstrator" height="350"/>
+<img src="https://raw.githubusercontent.com/wiki/BAMresearch/ModelCalibration/images/2020_10_DVM_Digital_images_20D38-48.jpg" alt="Hannover fair demonstrator" height="350"/>
 
-![Demonstrator](images/2020_10_DVM_Digital_images_20D38-1_small.jpg)
-![Foto Demonstrator2](images/2020_10_DVM_Digital_images_20D38-48.jpg)
 
 
 
