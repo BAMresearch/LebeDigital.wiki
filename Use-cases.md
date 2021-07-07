@@ -12,8 +12,13 @@ The problem is related to the identification of the Youngs modulus of concrete f
 ## Usecase Hannover fair demonstrator
 <img src="https://raw.githubusercontent.com/wiki/BAMresearch/ModelCalibration/images/2020_10_DVM_Digital_images_20D38-1_small.jpg" alt="Hannover fair demonstrator" height="200"/>
 <img src="https://raw.githubusercontent.com/wiki/BAMresearch/ModelCalibration/images/2020_10_DVM_Digital_images_20D38-48.jpg" alt="Hannover fair demonstrator" height="200"/>
+
 The setup is used to illustrate the concept of a digital twin. Here, additional information should be provided by augmenting data with models to predict data that is not measurable (in this case that could be a stress within the structure, e.g. for a fatigue analysis).
-In the setting, we are 
+In the setting, we are continously measuring the forces in 8 cables, the vertical displacement at 6 positions using laser sensors (10Hz) and additionally stereo cameras measuring displacements at the disk with the dots as seen in the figure. The latter is a different measuring device with a separate data acquisition system. 
+* The first question is to understand what a good model is (2D/3D, trusses/beams/beams with connections). 
+* Then, it is important to understand, where the model is "wrong" and potentially how to improve it.
+* The goal in realtime is to identify while the car is passing over the bridge information related to its position, the speed.
+* Finally, it is interesting to analyze the probability of failure, e.g. the probability the stress (not measured but an output of the bridge FEM model) is larger than a certain threshold.
 
 
 
